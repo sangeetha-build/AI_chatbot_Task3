@@ -1,0 +1,52 @@
+You: HI
+Bot: Hello! How can I help you?
+You: What is Java
+Bot: Java is a programming language.
+You: why
+Bot: Sorry, I don't understand that question.
+You: Python
+Bot: Sorry, I don't understand that question.
+You: What Is python
+Bot: Sorry, I don't understand that question.
+You: bye
+Bot: Goodbye! Have a nice day.
+You: hi
+Bot: Hello! How can I help you?
+You: collage
+Bot: Sorry, I don't understand that question.
+You: college
+Bot: A college is an educational institution.
+You: psr college
+Bot: A college is an educational institution.
+You: hi how are you
+Bot: Sorry, I don't understand that question.
+You: hi
+Bot: Hello! How can I help you?
+You: what is java
+Bot: Java is a programming language.
+You: college
+Bot: A college is an educational institution.
+You: java
+Bot: Java is a programming language.
+You: project
+Bot: Sorry, I don't understand that question.
+You: hi
+Bot: Hello! How can I help you?
+You: what is java
+Bot: Java is a programming language.
+You: java ?
+Bot: Java is a programming language.
+You: what is college
+Bot: A college is an educational institution.
+You: ok byee
+Bot: Sorry, I don't understand that question.
+You: hi
+Bot: Hello! How can I help you?
+You: what is java
+Bot: Java is a programming language.
+You: java
+Bot: Java is a programming language.
+You: college
+Bot: A college is an educational institution.
+You: ok bye
+Bot: Sorry, I don't understand that question.
